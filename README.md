@@ -109,7 +109,7 @@ Retrieval-Augmented Generation system that analyzes legal documents and provides
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/rohit-lodhi-58107229"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/rohit-lodhi08"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:rohitlodhi8839@gmail.com"><img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
