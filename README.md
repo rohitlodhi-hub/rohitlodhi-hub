@@ -8,8 +8,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=rohitlodhi-hub&color=7dd3fc&style=flat-square&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/rohitlodhi-hub?label=Followers&style=flat-square&color=7dd3fc" />
+
 
 </div>
 
