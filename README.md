@@ -144,7 +144,7 @@ Published research focused on **real-time driver drowsiness detection**, explori
 
 > **Research → Real-time AI → Safer roads.**
 
----
+
 
 ## 📊 GitHub Analytics
 
@@ -168,7 +168,6 @@ Published research focused on **real-time driver drowsiness detection**, explori
 
 </div>
 
----
 
 ## 🌱 Currently Exploring
 
@@ -205,9 +204,7 @@ MLOps                 ███████████░░░░░░░░�
               ┌─────────────────┐
               │   Keep Building │ ↻
               └─────────────────┘
-```
 
----
 
 ## 🤝 Let's Connect
 
