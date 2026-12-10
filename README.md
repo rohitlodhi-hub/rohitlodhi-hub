@@ -5,7 +5,7 @@
 ### `AIML Student • Computer Vision • Generative AI • Python`
 
 <a href="https://github.com/rohitlodhi-hub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+AI+that+solves+real-world+problems;Computer+Vision+%7C+RAG+%7C+LLMs;Creator+of+Dizzy+%26+LexLens;Always+Learning.+Always+Building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+with+AI+that+solves+real-world+problems;Computer+Vision+%7C+RAG+%7C+LLMs;Creator+of+Dizzy+%26+LexLens;Always+Learning.+Always+Building." alt="Typing SVG" />
 </a>
 
 <br/>
